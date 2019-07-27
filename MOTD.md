@@ -1,0 +1,1 @@
+MOTD (Welcome message) can be found in `motd.txt`!
