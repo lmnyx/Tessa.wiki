@@ -16,3 +16,17 @@ else
 ifend
 damage:100
 ```
+## Examples
+
+```
+question:wannaplay:Do you wanna play this game?
+if:wannaplay
+else
+damage:100
+ifend
+```
+```
+askinput:CHAR_NAME:What is your name?
+print:You woke up.
+sayvar:0:CHAR_NAME:Good morning, {0}!
+```
