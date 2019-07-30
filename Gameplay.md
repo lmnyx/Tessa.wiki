@@ -14,6 +14,14 @@ sayvar:CHARACTER_ID:VARIABLE_NAME:TEXT (Says text and variable as character, nee
 if:VARIABLE_NAME
 else
 ifend
+say:0:What is my sister's name?
+askinput:qc00:What is her sister's name?
+comparestr:qc00:Lilly
+say:0:Good!
+else
+say:0:Idiot.
+damage:100
+ifend
 damage:100
 ```
 ## Examples
