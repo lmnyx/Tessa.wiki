@@ -22,6 +22,7 @@ goend:FILE_NAME
 sound:FILE_NAME *(only wav)*
 tsound:ALT (excl/ast)
 beep:FREQ:TIME
+py:PYTHON_SCRIPT
 ```
 ## Examples
 
