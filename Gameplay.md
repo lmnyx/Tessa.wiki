@@ -17,6 +17,11 @@ ifend
 askinput:VARIABLE_NAME:TEXT
 comparestr:VARIABLE_NAME:TEXT
 damage:INTEGER
+go:FILE_NAME
+goend:FILE_NAME
+sound:FILE_NAME *(only wav)*
+tsound:ALT (excl/ast)
+beep:FREQ:TIME
 ```
 ## Examples
 
