@@ -23,6 +23,9 @@ sound:FILE_NAME *(only wav)*
 tsound:ALT (excl/ast)
 beep:FREQ:TIME
 py:PYTHON_SCRIPT
+give_item:TEXT
+take_item:TEXT
+has_item:TEXT
 ```
 ## Examples
 
